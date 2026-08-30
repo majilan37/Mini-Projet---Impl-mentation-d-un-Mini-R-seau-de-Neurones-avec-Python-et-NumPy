@@ -1,0 +1,11 @@
+Mini réseau de neurones NumPy - Résultats
+========================================
+Train shape : (384, 2), Test shape : (96, 2)
+TP=42, TN=51, FP=1, FN=2
+Accuracy=0.9688
+Precision=0.9767
+Recall=0.9545
+F1=0.9655
+AUC=0.9543
+
+Expériences sauvegardées dans results/experiments.csv
